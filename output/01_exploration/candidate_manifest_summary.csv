@@ -1,0 +1,93 @@
+doc_id,comment_id,source_pdf_id,target_pdf_id,num_positive_edits,num_negative_edits,comment_length,comment_preview,has_complete_text,quality_flags,source_text_length,target_text_length
+B1x8anVFPr,0,rJfSmvQDH,HkDEkw5oS,2,230,297,"I think to further verify the theoretical hypotheses of the paper , the authors should at least also study whether ( and",True,clean,0,1765
+B1x8anVFPr,1,rJfSmvQDH,HkDEkw5oS,1,231,133,"Did you try training post - LN Transformers and pre - LN Transformer with different # of layers from scratch ( i.e. , di",True,clean,0,1050
+B1x8anVFPr,2,rJfSmvQDH,HkDEkw5oS,1,231,177,"According to Thm . 1 , I think we should expect to see a plot where post - LN gradient expectation remains at the same l",True,clean,0,1050
+B1x8anVFPr,3,rJfSmvQDH,HkDEkw5oS,6,226,198,"I think this paper can be improved with more experimental settings to verify the claim it proposes ( i.e. , on the gradi",True,clean,0,1050
+o2UwRc8fbXI,0,jLPxR50Zq3,Vc2tetE2ZF,2,49,240,"-The capsule graph neural network section ( 2.2 ) is somewhat shallow and asks a lot of the reader , it could be benefic",True,clean,0,491
+o2UwRc8fbXI,2,jLPxR50Zq3,Vc2tetE2ZF,1,50,165,"It 's also not clear how the method would perform without the capsule components , i.e. is the assistant module strategy",True,clean,832,1589
+o2UwRc8fbXI,3,jLPxR50Zq3,Vc2tetE2ZF,2,49,186,"-No standard deviations are reported in the results in table 2 , and generally only marginal improvements are observed d",True,clean,832,1589
+o2UwRc8fbXI,4,jLPxR50Zq3,Vc2tetE2ZF,1,50,129,-Lack of meaningful runtime comparisons between the proposed method and the various previous works without the assistant,True,clean,0,614
+o2UwRc8fbXI,7,jLPxR50Zq3,Vc2tetE2ZF,1,50,213,"-In the discussion the authors claim the proposed approach improves the explainability of the model , but I do n't see h",True,clean,832,1589
+tJCwZBHm-jW,0,Omw76ZjMIO,bc_7fUxe3E,1,82,214,The effectiveness of pretrained weight would be more convincing if the author could do further ablation study to initial,True,clean,0,205
+H1enKkrFDB,1,HkzvPAOvB,XKbwpjEuI,6,243,118,"I suggest adding at least one other dataset ( CIFAR10 , or even better imagenet ) to improve their empirical results .",True,clean,541,911
+H1enKkrFDB,2,HkzvPAOvB,XKbwpjEuI,5,244,146,"Instead , train with a stopping criterion based on the cross - entropy loss on the training set and use the same stoppin",True,clean,541,911
+K5j7D81ABvt,1,W61SfPClzZ,a5JmKhmnVj,9,105,42,the evaluation protocol is quite unclear .,True,clean,0,552
+rkxZCJrtwS,1,S1rs8kFDH,Bk5VEm3jB,1,57,55,Can you justify the choice of euclidean norm in line 10,True,clean,0,356
+rkxZCJrtwS,3,S1rs8kFDH,Bk5VEm3jB,2,56,146,"In terms of the critic helping teach the actor , the direction of the gradient may be more important than the norm . Wha",True,clean,0,307
+xP37gkVKa_0,0,1JiuGxkIOP,zDYKQwB0lg,1,73,88,More detail is required to explain why multi - agent search is not theoretically sound .,True,clean,359,727
+xP37gkVKa_0,2,1JiuGxkIOP,zDYKQwB0lg,5,69,119,"The experimental setup requires significantly more details on the hardware used for training , testing and validating .",True,clean,346,438
+xP37gkVKa_0,4,1JiuGxkIOP,zDYKQwB0lg,1,73,162,"Table 1 is very busy , it may be worthwhile either taking fewer snapshots ( or fewer rows ) or removing the standard err",True,clean,704,1099
+-qB7ZgRNRq,0,vb_nVqnyqa,sCG7rSU34D,1,47,114,"Similarly , even when one employs the audio - textual model why should the model learn to predict the wrong span ?",True,clean,938,1295
+0NQdxInFWT_,1,Qhc5gj4P9X,dfsK3N5nXg,4,66,138,I found the toy example very constructed . It is not really easy to understand and does in my opinion not improve the qu,True,clean,703,430
+0NQdxInFWT_,3,Qhc5gj4P9X,dfsK3N5nXg,1,69,72,Does A - DPS consistently outperform DPS in low sampling ratio regimes ?,True,clean,571,1694
+-spj8FZD4y2,0,xjjeDLXvgYe,oQD0mkLcxS,6,68,109,my main concern is that the paper lacks theoretical performance guarantees for the clustering coding scheme .,True,clean,0,404
+-spj8FZD4y2,1,xjjeDLXvgYe,oQD0mkLcxS,8,66,254,"I believe including a characterization of how regret depends on the number of states , the rate constraint , number of a",True,clean,0,404
+-spj8FZD4y2,2,xjjeDLXvgYe,oQD0mkLcxS,3,71,170,"If providing theoretical analyses for the dependence on the state space is infeasible , at least having some experiments",True,clean,0,147
+-spj8FZD4y2,3,xjjeDLXvgYe,oQD0mkLcxS,6,68,219,"the paper would be much stronger if it includes theoretical guarantees for the clustering scheme , and also results / di",True,clean,0,404
+7udZAsEzd60,0,P7aQxx7WgN,rhGuNvr6Wc,1,156,149,I am however uncertain about whether the main result would be effective in explaining generalization error using VC dime,True,clean,0,622
+QmKblFEgQJ,1,O_AjW0nLsD,f8_tTzOzTx,1,164,137,"The authors use 80 % of all nodes for training . Is n't this percentage too much ? Ca n't we use , e.g. , 5 % of all nod",True,clean,0,1074
+uB12zutkXJR,2,Pz8MOyHbG6f,dGQ7WtZ2B,2,67,186,"Repeatedly , the claim is made that the model is more than 10x smaller than “ current large scale sequence models ” but ",True,clean,256,308
+nLb60uXd6Np,0,EToc1azgcA,UVKOHg7gcu,1,68,77,"For example , what are rotation - invariant geometric quantities for tuples ?",True,clean,136,661
+nLb60uXd6Np,1,EToc1azgcA,UVKOHg7gcu,2,67,58,Mathematical proof of rotational equivariance is missing .,True,clean,0,454
+nLb60uXd6Np,2,EToc1azgcA,UVKOHg7gcu,1,68,143,"While the paper shows an impressive performance in real - world tasks , I wonder about the efficiency in particular comp",True,clean,569,770
+cVak2hs06z,0,hvjPDOdipw,2uUK7dxSoA,1,198,76,* * Ablation study * * on importance of first stage ERM training is needed .,True,clean,895,1050
+2234Pp-9ikZ,0,HK7KOg_5RO,3CQIbpfQy,1,34,114,Maybe you should compare AutoKD with earlier KD - NAS approaches instead of NAGO to show the impact of KD on NAS .,True,clean,857,1386
+KPEFXR1HdIo,0,c5neAgcvU9,H-1LlNRW5,1,249,212,"The statement "" Previous research ( Liang et al . , 2019 ; Du et al . , 2021 ) suffers from this problem , which unfortu",True,clean,1752,1688
+giit4HdDNa,0,2PLVEOaQSH,Gy5hRLOYB,1,96,217,There is no evaluation of the number of functions evaluations in the paper ( as far as I can see ) . According to the ab,True,clean,0,959
+giit4HdDNa,1,2PLVEOaQSH,Gy5hRLOYB,3,94,256,"The only place where the authors seem to use the closed loop model is in the toy experiments , where the model performs ",True,clean,0,1470
+giit4HdDNa,2,2PLVEOaQSH,Gy5hRLOYB,5,92,156,It would be good to have a more thorough discussion of the differences between these models to better understand where t,True,clean,959,975
+giit4HdDNa,3,2PLVEOaQSH,Gy5hRLOYB,1,96,65,So I feel like this claim is questionable and should be removed .,True,clean,493,567
+b7ZRqEFXdQ,0,MYlj3F8cj8,ZoYm4fT7fC,1,85,101,Some related work   were missed such as DialogWAE [ Gu et al . 2019 ] and ARAML [ Ke et al . 2019 ] .,True,clean,1119,1293
+b7ZRqEFXdQ,3,MYlj3F8cj8,ZoYm4fT7fC,1,85,118,It is not clear for the authors to explicitly discriminate using Gumbel - softmax and other smoothed softmax methods .,True,clean,1119,1293
+zCu1BZYCueE,0,NTW3Ba909,4l0OM5Og1n,3,47,168,"My primary concern is that , given this paper is introducing a new hyperparameter tuning algorithm , there are no compar",True,clean,0,584
+zCu1BZYCueE,1,NTW3Ba909,4l0OM5Og1n,3,47,298,"For example , in Figure 3 , what is the best final validation and/or test accuracies achieved by autoHyper and by random",True,clean,0,584
+zCu1BZYCueE,3,NTW3Ba909,4l0OM5Og1n,2,48,71,It would useful to highlight how the suggested initial LRs were tuned .,True,clean,0,1080
+zCu1BZYCueE,6,NTW3Ba909,4l0OM5Og1n,1,49,259,"-It was initially confusing that the gradient notation was used for the constraint on Eq . 5 , it would be clearer if th",True,clean,1541,2274
+zCu1BZYCueE,7,NTW3Ba909,4l0OM5Og1n,2,48,217,"-Instead of calculating Z(λ ) with G¯λ(t , l ) , one could imagine making another baseline out of using validation accur",True,clean,0,981
+EG5Pgd7-MY,3,nQcW4mlX-,snoTzC6Ug,2,145,103,No comparison to white - box models ( e.g. [ 2 ] ) . How would this compare to the proposed framework ?,True,clean,1804,1822
+EG5Pgd7-MY,4,nQcW4mlX-,snoTzC6Ug,1,146,36,No in detailed comparison with [ 1 ],True,clean,1804,1822
+EG5Pgd7-MY,5,nQcW4mlX-,snoTzC6Ug,1,146,56,I hope authors could discuss the differences in detail .,True,clean,1804,1822
+DILxQP08O3B,0,iJUaBVSmdM,wzVcx2T0D,1,48,169,It is a bit strange that nothing is learned without the imitation pre - training . It would be good to dig deeper and pr,True,clean,0,945
+DILxQP08O3B,1,iJUaBVSmdM,wzVcx2T0D,1,48,58,Equation 1 is not clear . A brief explanation would help .,True,clean,520,582
+fmOOI2a3tQP,1,ZgCvjwu8x,kEoc3cMRkU,2,170,36,Or what is Z in definition of \phi ?,True,clean,103,136
+fmOOI2a3tQP,2,ZgCvjwu8x,kEoc3cMRkU,1,171,257,"My main concern is the validity of Block MDP assumption in real world . 
+ 1 . Authors have to be more upfront on why thi",True,clean,486,764
+hbzCPZEIUU,1,_MjsgCF_qg,_BeQkMO-ou,5,124,209,It will make this paper more interesting to have more experiments that analyzes the difference in feature distributions ,True,clean,0,453
+hbzCPZEIUU,2,_MjsgCF_qg,_BeQkMO-ou,5,124,373,"For example , an intuitive visualization of the feature space will be of great interest . An easy way for the visualziai",True,clean,0,453
+hbzCPZEIUU,6,_MjsgCF_qg,_BeQkMO-ou,2,127,342,"Some important ablation studies to justify some heuristic designs are very important and necessary . For example , there",True,clean,287,634
+ab7lBP7Fb60,0,WGprVzs-m7,ypfBCXaj1D,1,116,106,"-I can not find there EO Gap , DemP Gap and PP Gap of Tables 1 and 2 explained anywhere . What are those ?",True,clean,1630,2140
+ab7lBP7Fb60,1,WGprVzs-m7,ypfBCXaj1D,2,115,115,-I can not find any parameters for the DP training in the main text ( what was the epsilons / noise level etc . ? ),True,clean,1630,2140
+ab7lBP7Fb60,2,WGprVzs-m7,ypfBCXaj1D,1,116,52,-How does the size of the model affect the results ?,True,clean,378,624
+ab7lBP7Fb60,3,WGprVzs-m7,ypfBCXaj1D,2,115,206,"I did not check all the details from the supplementary material , but I think it would be good to add more description o",True,clean,852,1037
+ab7lBP7Fb60,4,WGprVzs-m7,ypfBCXaj1D,1,116,209,"-There now two additional parameters compared to DP - SGD ( for which rigorous hyperparameter tuning already 
+ seems qui",True,clean,793,980
+rsf1z-JSj87,1,kJcovEJ5Ea,1ffpG3y4IF,1,116,80,The reason behind using an adversarial loss is not really explained in the paper,True,clean,429,774
+rsf1z-JSj87,2,kJcovEJ5Ea,1ffpG3y4IF,1,116,58,It 's not clear which dataset was used in the experiment .,True,clean,883,891
+Skgvy64tvr,0,HkIqiDHDS,rsIhlRDaN,1,266,88,Section 4 : I would propose to fully define A_rob here or at least provide a reference .,True,clean,432,453
+Skgvy64tvr,2,HkIqiDHDS,rsIhlRDaN,2,265,288,"Since small changes have a big effect in k - WTA , it should be investigated how robust the k - WTA networks are with re",True,clean,0,505
+HklUCCVKDB,6,rJY4ucOPH,wT-tygrC1,2,66,49,Is there a constraint on the standard deviation ?,True,clean,0,204
+18Ys0-PzyPI,0,SMM850iUZn,SdOoa2hZzq,1,109,57,The paper does not discuss limitations or societal impact,True,clean,0,718
+dQ7Cy_ndl1s,0,UT9Z2ZCUUS,BKZMOlza0K,5,361,199,". 
+
+ In my opinion the theoretical contributions of the paper are the most interesting , and it would be useful if the a",True,clean,0,240
+dQ7Cy_ndl1s,1,UT9Z2ZCUUS,BKZMOlza0K,5,361,204,"My main complaint is that very little space is allocated to providing proof insights , and practical insights of regular",True,clean,0,240
+QJc4HWzF7FW,0,g-E0WC1hXy,x4h3r5fCcU,1,73,97,"For statement : the derivative of V is a scalar , why it is said to be negative semi - definite ?",True,clean,227,0
+QJc4HWzF7FW,1,g-E0WC1hXy,x4h3r5fCcU,2,72,201,The paper seems to skip an important step to explain the connection between minimizing the cumulative cost ( as in Eq . ,True,clean,672,809
+QJc4HWzF7FW,2,g-E0WC1hXy,x4h3r5fCcU,1,73,144,Is there a specific reason to update the representation learning parameter \hat{\theta}_1 and   prediction parameter \ha,True,clean,1177,1513
+QJc4HWzF7FW,3,g-E0WC1hXy,x4h3r5fCcU,1,73,95,"How does it work if   \hat{\theta } = [ \hat{\theta}_1 , \hat{\theta}_2 ] are updated jointly ?",True,clean,1177,1513
+QJc4HWzF7FW,4,g-E0WC1hXy,x4h3r5fCcU,2,72,109,Some heuristics in the algorithm such as user - defined parameters \zeta and \beta are not clear how to set .,True,clean,206,334
+bilHNPhT6-,1,2MuXxQeOns,GUu1GNRwv,1,180,170,I wonder if it is possible for the authors to compare some other multi objective baselines instead of linear scalarizati,True,clean,0,642
+bilHNPhT6-,2,2MuXxQeOns,GUu1GNRwv,1,180,114,"I am always curious how the authors implemented the multiobjective optimization part , ever since your first paper",True,clean,0,403
+bilHNPhT6-,3,2MuXxQeOns,GUu1GNRwv,1,180,174,But I never see an opensource code and it is really hard to get the intuition and computation efficiency of the proposed,True,clean,0,403
+l-kqekaFvI9,0,tJblbw5stG,jdblcSaFd,2,76,249,"As stated above , the discussion of Ma et al . , 2019 is very brief . Considering the similarities between both methods ",True,clean,1925,1949
+l-kqekaFvI9,1,tJblbw5stG,jdblcSaFd,1,77,176,"To a lesser degree Ding et al . , 2018 should also be discussed in more detail , as it also relies on the notion of grap",True,clean,1925,1949
+l-kqekaFvI9,2,tJblbw5stG,jdblcSaFd,1,77,256,"In the introduction ( top of page 2 ) , the authors mention that a domain discriminator might struggle when the discrepa",True,clean,0,825
+l-kqekaFvI9,5,tJblbw5stG,jdblcSaFd,1,77,81,"- At the end of the intro , extensive experiments are not a contribution per se .",True,clean,540,385
+C3qvk5IQIJY,2,gUgsHTIxWF,rR2-v3aiXV,1,423,185,[ * 2 ] also uses control theory to understand GAN ’s training and [ * 3 ] adopts control theory to improve the training,True,clean,1443,1569
+mEdwVCRJuX4,0,Gkef872YF9,YbbJQK_Y-_,1,104,212,"Also , what is the purpose of Section 2 if neither the one - dimensional case nor the nonparametric model will be used i",True,clean,45,270
+5fbUEUTZEn7,0,J-gldyovi,EwuRCAJLtM,1,83,243,"Regarding contribution # 1 "" Unlike existing approaches that require embedding the input graph 
+ into a larger , relaxed",True,clean,767,1031
+5fbUEUTZEn7,1,J-gldyovi,EwuRCAJLtM,1,83,243,"Usually , we would like to have a high dimensional feature space , to capture more abstract features of the input . I am",True,clean,767,1031
+5fbUEUTZEn7,2,J-gldyovi,EwuRCAJLtM,1,83,467,"Regarding the second paragraph in the related works section , where diffusion in GNNs is discussed - while the statement",True,clean,1139,1409
+5fbUEUTZEn7,3,J-gldyovi,EwuRCAJLtM,1,83,146,"However , it would be interesting to know how the proposed method would work , for instance , for node classification ( ",True,clean,0,731
+5fbUEUTZEn7,6,J-gldyovi,EwuRCAJLtM,4,80,163,"While this may be fine , I think that the authors can strengthen their claims by adding some information regarding the r",True,clean,0,214

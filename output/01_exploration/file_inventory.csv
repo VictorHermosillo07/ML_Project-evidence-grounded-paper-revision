@@ -1,0 +1,11 @@
+File Name,Size (MB),Size (KB),File Type
+alignment_human_eval.jsonl,0.05,51.4,JSONL
+edit_labels_dev.jsonl,0.07,69.7,JSONL
+edit_labels_test.jsonl,0.12,127.7,JSONL
+edit_labels_train.jsonl,0.43,437.3,JSONL
+generated_edits.jsonl,0.32,322.9,JSONL
+paper_edits.jsonl,12.28,12579.3,JSONL
+raw_split_ids.json,0.55,559.9,JSON
+review_comments.jsonl,1.33,1362.5,JSONL
+review_replies.jsonl,189.76,194317.4,JSONL
+s2orc.tar.gz,89.29,91433.3,GZ

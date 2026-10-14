@@ -1,0 +1,71 @@
+{
+  "review_comments.jsonl": {
+    "comment_id": "int",
+    "doc_id": "str",
+    "annotation": "str",
+    "comment": "str",
+    "comment_context": "str",
+    "review_id": "str"
+  },
+  "paper_edits.jsonl": {
+    "doc_id": "str",
+    "source_pdf_id": "str",
+    "target_pdf_id": "str",
+    "edits": "list"
+  },
+  "edit_labels_test.jsonl": {
+    "doc_id": "str",
+    "comment_id": "int",
+    "positive_edits": "list",
+    "negative_edits": "list",
+    "annotation": "str",
+    "split": "str"
+  },
+  "edit_labels_train.jsonl": {
+    "doc_id": "str",
+    "comment_id": "int",
+    "positive_edits": "list",
+    "negative_edits": "list",
+    "annotation": "str",
+    "split": "str"
+  },
+  "edit_labels_dev.jsonl": {
+    "doc_id": "str",
+    "comment_id": "int",
+    "positive_edits": "list",
+    "negative_edits": "list",
+    "annotation": "str",
+    "split": "str"
+  },
+  "alignment_human_eval.jsonl": {
+    "doc_id": "str",
+    "comment_id": "int",
+    "positive_edits": "list",
+    "annotation": "str",
+    "comment": "str"
+  },
+  "generated_edits.jsonl": {
+    "source_pdf_id": "str",
+    "openreview_base_pdf": "str",
+    "gpt_edit": "str",
+    "annotations": "dict",
+    "comment_id": "int",
+    "doc_id": "str",
+    "annotation": "str",
+    "comment": "str",
+    "comment_context": "str",
+    "review_id": "str"
+  },
+  "review_replies.jsonl": {
+    "id": "str",
+    "tcdate": "int",
+    "tmdate": "int",
+    "forum": "str",
+    "invitation": "str",
+    "replyto": "str",
+    "writers": "list",
+    "readers": "list",
+    "content": "dict",
+    "author_replies": "list"
+  }
+}

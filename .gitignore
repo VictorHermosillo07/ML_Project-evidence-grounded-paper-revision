@@ -1,0 +1,24 @@
+# Dataset directory (ARIES raw corpus is large and downloaded via notebook/S3)
+data/
+*.tar.gz
+*.sqlite
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment & Virtualenvs
+.venv/
+venv/
+env/
+*.env
+
+# macOS & OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.idea/
+.vscode/

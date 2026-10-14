@@ -1,0 +1,45 @@
+[
+  {
+    "check": "missing_identifiers_comments",
+    "total_records": 4088,
+    "missing_doc_id": 0,
+    "missing_comment_id": 1720,
+    "missing_text": 0
+  },
+  {
+    "check": "missing_identifiers_paper_edits",
+    "total_records": 1720,
+    "missing_doc_id": 0,
+    "missing_source_pdf_id": 0,
+    "missing_target_pdf_id": 0
+  },
+  {
+    "check": "duplicate_records",
+    "duplicate_comments": 0,
+    "duplicate_paper_edits": 0
+  },
+  {
+    "check": "comments_without_alignments",
+    "total_unique_comments": 4088,
+    "with_alignments": 4088,
+    "without_alignments": 0
+  },
+  {
+    "check": "orphaned_references",
+    "alignments_missing_comments": 0,
+    "alignments_missing_paper_edits": 0
+  },
+  {
+    "check": "s2orc_availability",
+    "total_pdf_ids": 3440,
+    "found_in_s2orc": 3440,
+    "missing_from_s2orc": 0,
+    "docs_with_both_s2orc": 1720
+  },
+  {
+    "check": "comment_text_quality",
+    "total_comments": 4088,
+    "empty_comments": 0,
+    "very_short_comments": 0
+  }
+]
