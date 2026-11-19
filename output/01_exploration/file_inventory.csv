@@ -1,11 +1,11 @@
-filename,size_bytes,size_mb
-alignment_human_eval.jsonl,52624,0.05
-edit_labels_dev.jsonl,71421,0.07
-edit_labels_test.jsonl,130783,0.12
-edit_labels_train.jsonl,447768,0.43
-generated_edits.jsonl,330670,0.32
-paper_edits.jsonl,12881188,12.28
-raw_split_ids.json,573306,0.55
-review_comments.jsonl,1395177,1.33
-review_replies.jsonl,198981013,189.76
-s2orc.tar.gz,93627656,89.29
+File Name,Size (MB),Size (KB),File Type
+alignment_human_eval.jsonl,0.05,51.4,JSONL
+edit_labels_dev.jsonl,0.07,69.7,JSONL
+edit_labels_test.jsonl,0.12,127.7,JSONL
+edit_labels_train.jsonl,0.43,437.3,JSONL
+generated_edits.jsonl,0.32,322.9,JSONL
+paper_edits.jsonl,12.28,12579.3,JSONL
+raw_split_ids.json,0.55,559.9,JSON
+review_comments.jsonl,1.33,1362.5,JSONL
+review_replies.jsonl,189.76,194317.4,JSONL
+s2orc.tar.gz,89.29,91433.3,GZ

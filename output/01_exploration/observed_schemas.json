@@ -13,14 +13,6 @@
     "target_pdf_id": "str",
     "edits": "list"
   },
-  "edit_labels_test.jsonl": {
-    "doc_id": "str",
-    "comment_id": "int",
-    "positive_edits": "list",
-    "negative_edits": "list",
-    "annotation": "str",
-    "split": "str"
-  },
   "edit_labels_train.jsonl": {
     "doc_id": "str",
     "comment_id": "int",
@@ -30,6 +22,14 @@
     "split": "str"
   },
   "edit_labels_dev.jsonl": {
+    "doc_id": "str",
+    "comment_id": "int",
+    "positive_edits": "list",
+    "negative_edits": "list",
+    "annotation": "str",
+    "split": "str"
+  },
+  "edit_labels_test.jsonl": {
     "doc_id": "str",
     "comment_id": "int",
     "positive_edits": "list",

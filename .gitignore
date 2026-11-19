@@ -25,3 +25,12 @@ Thumbs.db
 
 PROJECT_WALKTHROUGH_AND_NEXT_STEPS.md
 PROJECT_WALKTHROUGH_AND_NEXT_STEPS.pdf
+
+# Regenerable full-manuscript preparation exports (large JSONL files)
+output/02_preparation/train.jsonl
+output/02_preparation/dev.jsonl
+output/02_preparation/test.jsonl
+output/02_preparation/*.part
+
+# Tui reference files kept locally on this branch
+/*_Tui.*

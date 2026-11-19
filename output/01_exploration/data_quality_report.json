@@ -1,45 +1,93 @@
 [
   {
-    "check": "missing_identifiers_comments",
-    "total_records": 4088,
-    "missing_doc_id": 0,
-    "missing_comment_id": 1720,
-    "missing_text": 0
+    "check_id": 1,
+    "check_name": "Missing Identifiers",
+    "passed": true,
+    "details": {
+      "comments_missing_doc_id": 0,
+      "comments_missing_comment_id": 0,
+      "comments_missing_text": 0,
+      "edits_missing_doc_id": 0,
+      "edits_missing_source_pdf": 0,
+      "edits_missing_target_pdf": 0
+    }
   },
   {
-    "check": "missing_identifiers_paper_edits",
-    "total_records": 1720,
-    "missing_doc_id": 0,
-    "missing_source_pdf_id": 0,
-    "missing_target_pdf_id": 0
+    "check_id": 2,
+    "check_name": "Duplicate Records",
+    "passed": true,
+    "details": {
+      "duplicate_comments": 0,
+      "duplicate_docs": 0,
+      "duplicate_alignments": 0
+    }
   },
   {
-    "check": "duplicate_records",
-    "duplicate_comments": 0,
-    "duplicate_paper_edits": 0
+    "check_id": 3,
+    "check_name": "Positive Alignment Coverage",
+    "passed": true,
+    "details": {
+      "total_comments": 4088,
+      "comments_with_positive_alignment": 3979,
+      "comments_without_alignment": 109,
+      "coverage_pct": 97.3
+    }
   },
   {
-    "check": "comments_without_alignments",
-    "total_unique_comments": 4088,
-    "with_alignments": 4088,
-    "without_alignments": 0
+    "check_id": 4,
+    "check_name": "Reference Integrity",
+    "passed": true,
+    "details": {
+      "orphaned_alignment_comments": 0,
+      "orphaned_alignment_docs": 0,
+      "invalid_positive_edit_ids": 0,
+      "invalid_negative_edit_ids": 0,
+      "overlapping_pos_neg": 0
+    }
   },
   {
-    "check": "orphaned_references",
-    "alignments_missing_comments": 0,
-    "alignments_missing_paper_edits": 0
+    "check_id": 5,
+    "check_name": "S2ORC File Availability",
+    "passed": true,
+    "details": {
+      "total_referenced": 3440,
+      "total_available": 3440,
+      "coverage_pct": 100.0
+    }
   },
   {
-    "check": "s2orc_availability",
-    "total_pdf_ids": 3440,
-    "found_in_s2orc": 3440,
-    "missing_from_s2orc": 0,
-    "docs_with_both_s2orc": 1720
+    "check_id": 6,
+    "check_name": "Comment Text Quality",
+    "passed": true,
+    "details": {
+      "empty_comments": 0,
+      "very_short_comments": 0,
+      "mean_length": 230.7,
+      "median_length": 191.0
+    }
   },
   {
-    "check": "comment_text_quality",
-    "total_comments": 4088,
-    "empty_comments": 0,
-    "very_short_comments": 0
+    "check_id": 7,
+    "check_name": "Paper Split Separation",
+    "passed": true,
+    "details": {
+      "overlaps": [
+        {
+          "first_split": "dev",
+          "second_split": "test",
+          "shared_papers": 0
+        },
+        {
+          "first_split": "dev",
+          "second_split": "train",
+          "shared_papers": 0
+        },
+        {
+          "first_split": "test",
+          "second_split": "train",
+          "shared_papers": 0
+        }
+      ]
+    }
   }
 ]

@@ -1,0 +1,12 @@
+{"alignment_split": "train", "doc_id": "3FvF1db-bKT", "comment_id": 0, "reason": "target_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "45Mr7LeKR9", "comment_id": 0, "reason": "Empty manuscript: jGq3rr6fA", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "45Mr7LeKR9", "comment_id": 1, "reason": "Empty manuscript: jGq3rr6fA", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "45Mr7LeKR9", "comment_id": 2, "reason": "Empty manuscript: jGq3rr6fA", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "45Mr7LeKR9", "comment_id": 3, "reason": "Empty manuscript: jGq3rr6fA", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "48RBsJwGkJf", "comment_id": 0, "reason": "target_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "Az-7gJc6lpr", "comment_id": 0, "reason": "source_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "BylRkAEKDH", "comment_id": 1, "reason": "target_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "RNnKhz25N1O", "comment_id": 0, "reason": "source_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "pGIHq1m7PU", "comment_id": 4, "reason": "source_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "rJxq3kHKPH", "comment_id": 0, "reason": "target_idxs references an empty paragraph", "error_type": "ValueError"}
+{"alignment_split": "train", "doc_id": "rJxq3kHKPH", "comment_id": 1, "reason": "target_idxs references an empty paragraph", "error_type": "ValueError"}

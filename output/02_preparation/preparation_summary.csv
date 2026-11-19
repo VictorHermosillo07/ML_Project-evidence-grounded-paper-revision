@@ -1,0 +1,4 @@
+preparation_seconds,split,input_comments,valid_comments,rejected_comments,unique_papers,modification,insertion,deletion,mixed,unchanged,no_aligned_edit
+3.872,train,3350,3338,12,1485,1178,2160,0,0,0,0
+0.524,dev,542,541,1,189,176,365,0,0,0,0
+0.17,test,196,196,0,42,39,33,1,14,0,109
