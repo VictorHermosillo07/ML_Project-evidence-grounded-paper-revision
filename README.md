@@ -4,22 +4,22 @@ A machine learning project exploring how to generate evidence-backed, actionable
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
-When authors revise research papers based on peer reviews, identifying the exact passages that need modification can be challenging. This project develops and evaluates an AI feedback system comparing two approaches:
+When authors revise research papers based on peer reviews, identifying the exact passages that need modification can be challenging. The planned feedback comparison has two approaches:
 
 1. **Baseline System:** An instruction-tuned LLM that generates revision recommendations directly from the manuscript passage and issue type.
-2. **Proposed System (Retrieval-Augmented):** Uses **Sentence-BERT** embeddings and cosine similarity to retrieve the top relevant manuscript sentences as explicit evidence before prompting the LLM for structured, actionable feedback.
+2. **Proposed System (Retrieval-Augmented):** Uses **Sentence-BERT** embeddings and cosine similarity to retrieve the top relevant manuscript paragraphs as explicit evidence before prompting the LLM for structured, actionable feedback.
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
     A[ARIES Dataset: Manuscript + Review Comments + Author Edits] --> B[Preprocessing & Test Set Selection]
     B --> C1[Baseline Pipeline: Passage + Issue Type -> LLM]
-    B --> C2[Proposed Pipeline: Sentence-BERT Retrieval -> Top Evidence -> LLM]
+    B --> C2[Proposed Pipeline: Paragraph Retrieval -> Top Evidence -> LLM]
     C1 --> D1[Generic Feedback]
     C2 --> D2[Evidence-Grounded Feedback]
     D1 --> E[Comparative Evaluation: Evidence Correctness, Actionability, Alignment]
@@ -28,12 +28,16 @@ flowchart TD
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
-├── 01_aries_exploration.ipynb      # ARIES dataset inspection, schemas & candidate manifest creation
+├── 01_aries_exploration.ipynb      # Download, inspection, and data quality
+├── 02_data_preparation.ipynb       # Prepare and validate train/dev/test
+├── 03_evidence_retrieval_and_baseline.ipynb  # TF-IDF and pretrained MiniLM
 ├── output/
-│   └── 01_exploration/             # Data quality reports, file inventory & candidate manifests
+│   ├── 01_exploration/             # Data quality reports and file inventory
+│   ├── 02_preparation/             # Prepared data and validation reports
+│   └── 03_retrieval/               # Evidence, metrics, and manual review tables
 ├── Evidence-grounded and...pdf      # Project proposal & architecture documentation
 ├── .gitignore                      # Excludes raw data archives & virtual environments
 └── README.md
@@ -43,24 +47,49 @@ flowchart TD
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-### 1. Prerequisites
-- Python 3.10+
-- Recommended packages:
-  ```bash
-  pip install pandas requests sentence-transformers spacy scikit-learn
-  ```
+### 1. Project environment
+
+Use the single `.venv` environment for notebooks 01–03. The local environment
+was verified with Python 3.15.2. From the project directory:
+
+```bash
+python3.15 -m venv .venv  # Only when .venv does not already exist.
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name aries_env --display-name "Python (aries_env)"
+python -m jupyterlab
+```
+
+In your notebook editor, select **Python (aries_env)** (or the project's
+`.venv/bin/python`), then restart the kernel. Activating a terminal environment
+does not switch an already-open notebook kernel. Verify with:
+
+```python
+import sys
+import torch
+print(sys.executable)
+print(torch.__version__)
+```
+
+The executable should end in `Project/.venv/bin/python`. All three project
+notebooks declare this kernel. The requirements include data preparation,
+retrieval, Jupyter, and Transformers/Accelerate for the planned generation stage.
+Tui's unchanged reference notebooks contain Colab-specific setup; `google.colab`
+and GPU-specific optional packages are not required by our local notebooks.
+For Colab, upload `requirements.txt` and run `%pip install -r requirements.txt`
+before imports, then use the notebook's commented Colab paths.
 
 ### 2. Run the Exploration Notebook
-To inspect the ARIES dataset, run data quality audits, and extract candidate samples:
+To inspect the ARIES dataset, and run data quality audits:
 ```bash
-jupyter notebook 01_aries_exploration.ipynb
+python -m jupyterlab 01_aries_exploration.ipynb
 ```
 
 ---
 
-## 📚 Key References
+## Key References
 - **ARIES Dataset:** D'Arcy et al., *"ARIES: A Corpus of Scientific Paper Edits Made in Response to Peer Reviews"*, ACL 2024. [arXiv:2306.12587](https://arxiv.org/abs/2306.12587)
 - **Sentence-BERT:** Reimers & Gurevych, *"Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks"*, EMNLP 2019. [arXiv:1908.10084](https://arxiv.org/abs/1908.10084)
 
@@ -92,14 +121,24 @@ Synthetic train/dev data does not provide confirmed same-paper negatives.
 An insertion without a source paragraph has no directly aligned original passage;
 evaluate those cases separately from source-paragraph retrieval.
 
-`02_evidence_retrieval.ipynb` and `03_feedback_generation.ipynb` now read these
-exports. Their model experiments remain separate from preparation validation.
-`03_evidence_retrieval_and_baseline.ipynb` remains an explicitly labeled
-aligned-passage diagnostic, selects records with both reference passages, and
-uses dev by default; it is not a whole-paper retrieval benchmark.
+`03_evidence_retrieval_and_baseline.ipynb` now retrieves paragraphs from complete
+original manuscripts using TF-IDF and pretrained MiniLM. The default processes all train and dev
+papers (`DATA_SPLITS = ("train", "dev")`, `MAX_PAPERS = None`), reporting
+metrics separately. Set `MAX_PAPERS = 5` for a quick sample per split.
+Train results are diagnostic; use dev for model selection and reserve test
+for the final comparison. These runs do not fine-tune the models.
+Run from the project root using the prepared exports from 02. Optional commented
+Colab paths are provided. Each run saves evidence, alignment metrics, manual
+annotations, and configuration under `output/03_retrieval/train_dev/<run_id>/`.
+Comments without original paragraph alignments receive evidence but are excluded
+from automatic alignment metrics. These proxy scores do not measure feedback quality.
 
-Run preparation regression checks with:
+Fine-tuning is the next increment in 03. Planned notebook 04 will generate feedback
+from the saved evidence; 05 will compare final results. Tui's local reference
+notebooks remain unchanged and are ignored by Git.
+
+Run preparation and retrieval regression checks in an environment with the notebook dependencies:
 
 ```bash
-python3 -m unittest discover -s tests -v
+python -m unittest discover -s tests -v
 ```

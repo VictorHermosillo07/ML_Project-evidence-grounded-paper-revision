@@ -1,0 +1,42 @@
+{
+  "run_id": "20261119T080918346526Z",
+  "stage": "pretrained_baseline",
+  "split": "dev",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": null,
+  "device": "cpu",
+  "seed": 42,
+  "max_papers": 5,
+  "selected_paper_ids": [
+    "46lmrnVBHBL",
+    "AJsI-ymaKn_",
+    "JLbXkHkLCG6",
+    "L3iGqaCTWS9",
+    "rkxKwJrKPS"
+  ],
+  "top_k_values": [
+    1,
+    3,
+    5
+  ],
+  "encoding_batch_size": 16,
+  "encoder_max_sequence_length": 256,
+  "local_files_only": true,
+  "input_sha256": "775a2cc99ee9fa19f15d3f0c76bf173cca1cb07ddb1d83cbb3630faba0a416a9",
+  "query_field": "comment_text",
+  "candidate_fields": [
+    "manuscript_paragraphs",
+    "manuscript_paragraph_ids",
+    "manuscript_sections"
+  ],
+  "chunk_pooling": "Mean of normalized chunk embeddings, then normalize; all text retained",
+  "evaluation": "Original paragraphs linked to positive edits; ineligible queries excluded, not scored zero",
+  "versions": {
+    "python": "3.14.6",
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "sklearn": "1.9.1",
+    "sentence_transformers": "6.2.0"
+  }
+}
