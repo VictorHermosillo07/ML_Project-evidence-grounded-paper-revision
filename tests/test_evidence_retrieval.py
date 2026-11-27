@@ -2,13 +2,15 @@
 import ast
 import json
 import unittest
+import random
+import pandas as pd
 from pathlib import Path
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 notebook_path = Path(__file__).resolve().parents[1] / '03_evidence_retrieval_and_baseline.ipynb'
-namespace = dict(np=np, TfidfVectorizer=TfidfVectorizer, cosine_similarity=cosine_similarity)
+namespace = dict(random=random, pd=pd, np=np, TfidfVectorizer=TfidfVectorizer, cosine_similarity=cosine_similarity)
 for cell in json.loads(notebook_path.read_text())['cells']:
     if cell['cell_type'] == 'code':
         functions = [node for node in ast.parse(''.join(cell['source'])).body if isinstance(node, ast.FunctionDef)]
@@ -26,6 +28,25 @@ class FakeEncoder:
 
 
 class RetrievalTests(unittest.TestCase):
+    def test_sample_modes_are_reproducible_and_bounded(self):
+        select = namespace['select_paper_ids']
+        papers = list(range(189))
+        self.assertEqual(len(select(papers, 50, 42)), 50)
+        self.assertEqual(len(select(papers, 'half', 42)), 95)
+        self.assertEqual(select(papers, None, 42), papers)
+        self.assertEqual(select(papers, 50, 42), select(papers[::-1], 50, 42))
+        self.assertEqual(select([1, 2], 50, 42), [1, 2])
+        for invalid in [0, -1, True, 'invalid']:
+            with self.assertRaises(ValueError):
+                select(papers, invalid, 42)
+
+    def test_inspection_groups_distinguish_unscorable_cases(self):
+        classify = namespace['describe_case']
+        for lexical, semantic, expected in [(1, 1, 'both_hit'), (0, 0, 'both_miss'),
+                                            (1, 0, 'only_tfidf_hits'), (0, 1, 'only_minilm_hits'),
+                                            (np.nan, np.nan, 'no_original_reference')]:
+            self.assertEqual(classify({'tfidf': lexical, 'sbert': semantic}), expected)
+
     def test_empty_filter_preserves_ids_and_short_paragraphs(self):
         result = namespace['prepare_paragraphs']({'manuscript_paragraphs': ['', 'Short.', 'Appendix'], 'manuscript_paragraph_ids': [0, 1, 2], 'manuscript_sections': ['', 'Body', 'Back']})
         self.assertEqual([p['paragraph_id'] for p in result], [1, 2])

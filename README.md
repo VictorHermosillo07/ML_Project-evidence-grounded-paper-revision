@@ -122,9 +122,11 @@ An insertion without a source paragraph has no directly aligned original passage
 evaluate those cases separately from source-paragraph retrieval.
 
 `03_evidence_retrieval_and_baseline.ipynb` now retrieves paragraphs from complete
-original manuscripts using TF-IDF and pretrained MiniLM. The default processes all train and dev
-papers (`DATA_SPLITS = ("train", "dev")`, `MAX_PAPERS = None`), reporting
-metrics separately. Set `MAX_PAPERS = 5` for a quick sample per split.
+original manuscripts using TF-IDF and pretrained MiniLM. Choose one `MAX_PAPERS` assignment: `50` (the default small run), `"half"`
+(half of each split, rounded up), or `None` (all papers). Metrics for train
+and dev remain separate. At the bottom, the inspection section compares
+comments, reference paragraphs, and retrieved evidence. Change `CASE_NUMBER`
+and rerun only the final cell to inspect another case without rerunning models.
 Train results are diagnostic; use dev for model selection and reserve test
 for the final comparison. These runs do not fine-tune the models.
 Run from the project root using the prepared exports from 02. Optional commented
@@ -133,7 +135,22 @@ annotations, and configuration under `output/03_retrieval/train_dev/<run_id>/`.
 Comments without original paragraph alignments receive evidence but are excluded
 from automatic alignment metrics. These proxy scores do not measure feedback quality.
 
-Fine-tuning is the next increment in 03. Planned notebook 04 will generate feedback
+`03b_retriever_fine_tuning.ipynb` supports two modes:
+- `RUN_MODE = "evaluate_saved"` (default): compare original MiniLM with the
+  existing checkpoint on all dev, without training. Set `SAVED_MODEL_DIR` to
+  the local checkpoint folder; Colab needs the complete folder uploaded.
+- `RUN_MODE = "train"`: start a new candidate from original MiniLM using all
+  train papers and one epoch. Choose `TRAINING_OBJECTIVE = "standard"` or
+  `"symmetric"`; the latter averages both retrieval directions.
+
+Use the same dev coverage and seed for objective comparisons. Each run saves
+its own configuration, per-comment metrics, and comparison under
+`output/03b_fine_tuning/<run_id>/`. Training runs also save model weights,
+training logs, and sampled pair IDs. No additional dependencies are required.
+Restart the kernel and run in order when changing modes. The new modes have
+been syntax-checked but have not been executed by the assistant.
+
+Planned notebook 04 will generate feedback
 from the saved evidence; 05 will compare final results. Tui's local reference
 notebooks remain unchanged and are ignored by Git.
 
