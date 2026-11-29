@@ -1,0 +1,4 @@
+source_run,model,condition,responses,papers,passes_checks,unknown_references,no_usable_evidence,prompt_echoes,output_limits,mean_seconds
+20261128T074735124782Z,phi,retrieved,20,19,10,0,1,0,1,10.429553968648543
+20261128T074735124782Z,qwen,retrieved,20,19,15,0,1,0,1,8.065428433347552
+20261128T212717469195Z,qwen_7b,retrieved,20,19,6,0,1,0,0,13.674300481152022

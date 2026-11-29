@@ -71,3 +71,46 @@ def paired_results(responses):
 
 def source_manifest(paths):
     return [{'path': str(path), 'sha256': hashlib.sha256(Path(path).read_bytes()).hexdigest()} for path in paths]
+
+
+def paper_bootstrap(pairs, repetitions=5000, seed=42):
+    """Equal-paper mean difference in check pass rates, with papers resampled as clusters.
+
+    Descriptive development-sample interval, not a held-out quality claim.
+    """
+    import numpy as np
+    rows = []
+    if pairs.empty:
+        return pd.DataFrame(rows)
+    for (source_run, model), group in pairs.groupby(['source_run', 'model']):
+        differences = group.assign(difference=group.retrieved_pass.astype(float) - group.baseline_pass.astype(float))
+        paper_means = differences.groupby('doc_id')['difference'].mean().to_numpy()
+        rng = np.random.default_rng(seed)
+        samples = paper_means[rng.integers(len(paper_means), size=(repetitions, len(paper_means)))].mean(axis=1)
+        rows.append(dict(source_run=source_run, model=model, papers=len(paper_means), pairs=len(group),
+                         mean_difference=paper_means.mean(),
+                         ci_low=float(np.quantile(samples, .025)) if len(paper_means) > 1 else None,
+                         ci_high=float(np.quantile(samples, .975)) if len(paper_means) > 1 else None))
+    return pd.DataFrame(rows)
+
+
+def latest_complete_paired_run(root=Path('output/04_generation')):
+    """Find a completed two-condition run; ignore diagnostic and interrupted runs."""
+    for directory in sorted(Path(root).iterdir(), reverse=True):
+        config_path = directory / 'run_config.json'
+        if not config_path.is_file():
+            continue
+        settings = json.loads(config_path.read_text())
+        if set(settings.get('conditions', [])) != {'retrieved', 'manuscript_prefix'}:
+            continue
+        expected = {(model, condition, doc, comment)
+                    for model in settings['models'] for condition in settings['conditions']
+                    for doc, comment in settings['selected_comments']}
+        try:
+            outputs = [r for file in directory.glob('*_feedback.jsonl') for r in read_jsonl(file)]
+        except json.JSONDecodeError:
+            continue  # A writer may not have finished the last line yet.
+        actual = [(r['model'], r.get('condition'), r['doc_id'], r['comment_id']) for r in outputs]
+        if expected and len(actual) == len(expected) and set(actual) == expected:
+            return directory
+    return None

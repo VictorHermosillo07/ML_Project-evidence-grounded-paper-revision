@@ -1,0 +1,26 @@
+[
+  {
+    "path": "output/03_retrieval/train_dev/20261119T205516081624Z/retrieval_summary.csv",
+    "sha256": "06b6cddb6f6ca42a03d3610d2462847272820e14c542eec6d28ffec09043fa9a"
+  },
+  {
+    "path": "output/03b_fine_tuning/20261127T220226919189Z/dev_comparison.csv",
+    "sha256": "c5253e7e258b704cb8acc7a62791496e0cee10b446188967076b56a8537cffcc"
+  },
+  {
+    "path": "output/04_generation/20261128T074735124782Z/qwen_feedback.jsonl",
+    "sha256": "c8d443e4ce2e5c1082dcd880b3422bfb7378ddbfeb05d91cc57738183186ab23"
+  },
+  {
+    "path": "output/04_generation/20261128T074735124782Z/phi_feedback.jsonl",
+    "sha256": "4ff3b2422f82147054f81ac79eda2b19b1e0bd773ad493bba5fa57bd7afd041f"
+  },
+  {
+    "path": "output/04_generation/20261128T212717469195Z/qwen_7b_feedback.jsonl",
+    "sha256": "8bc0471517a73b685ca761643279774b62d854d5256533b183cc80f6972d7c40"
+  },
+  {
+    "path": "output/04_generation/20261129T024410883112Z/qwen_feedback.jsonl",
+    "sha256": "4bc4b9723deb4b1898cef2851642621d9cf9f875417833904d2ea7f26e939762"
+  }
+]

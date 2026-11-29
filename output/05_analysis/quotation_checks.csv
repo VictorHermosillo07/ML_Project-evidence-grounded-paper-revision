@@ -1,0 +1,9 @@
+model,doc_id,comment_id,quote,status,matched_paragraph_ids
+qwen,BJleph4KvS,2,"By the property of Haar basis, the HaarPooling only drops the high frequency (or detailed) information of the input data. The X out j has good approximation to X in j . Thus, the major data information (i.e. the low frequency coefficients) is preserved in the pooling, and the loss of the information is small.",exact_match,[36]
+qwen,S6eHczgYpnu,0,"interesting nuances of the communication autoencoder learning task,",not_found_in_context,[]
+phi,BJleph4KvS,2,The HaarPooling only drops the high frequency (or detailed) information of the input data. The X out j has good approximation to X in j.,not_found_in_context,[]
+phi,BJleph4KvS,2,"To define pooling, we remove the high-frequency coefficients in Haar wavelet representation and obtain the compressive Haar transforms for the feature X in j at layers j = 0, . . . , K − 1, which then gives the HaarPooling in Definition 1.",exact_match,[61]
+qwen_7b,S1g_S0VYvr,0,"vanilla AdaMVE does not improve performance over the baselines, due to the difficulty to catch the error of an online updated model.",exact_match,[62]
+qwen_7b,BJleph4KvS,2,"By the property of Haar basis, in the Haar transforms for layer j, 0 ≤ j ≤ K − 1, of the N j Haar coefficients, the first N j+1 coefficients are low-frequency coefficients, which reflect the approximation to the original data, and the other (N j − N j+1 ) coefficients are in high frequency, which contain fine details of the Haar wavelet decomposition.",exact_match,[61]
+qwen_7b,5Qkd7-bZfI,0,"extreme agents, especially slow listeners, behave as kinetic bottlenecks, forcing the speakers to structure their languages.",exact_match,[51]
+qwen_7b,RmB-zwXOIVC,1,hard exploration video games,not_found_in_context,[]

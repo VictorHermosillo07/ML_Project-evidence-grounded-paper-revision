@@ -1,8 +1,9 @@
 """Lightweight checks for saved feedback; these do not establish factual accuracy."""
 import re
 from collections import defaultdict
+from quote_verification import verify_quotations
 
-EVALUATOR_VERSION = "rules_v3"
+EVALUATOR_VERSION = "rules_v4"
 CITATION_PATTERN = r"\bParagraph\s+(\d+)\b"
 
 
@@ -56,7 +57,7 @@ def evaluate_response(response):
         warnings.append("repetitive_output")
     if response.get("reached_output_limit", False):
         warnings.append("output_limit")
-    return {**response, **checks, "warnings": warnings, "evaluator_version": EVALUATOR_VERSION,
+    return {**response, **checks, "quote_checks": verify_quotations(response), "warnings": warnings, "evaluator_version": EVALUATOR_VERSION,
             "factual_accuracy": "not_evaluated"}
 
 

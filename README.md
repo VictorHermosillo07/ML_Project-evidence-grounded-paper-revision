@@ -64,7 +64,7 @@ results but starts a new run on rerun; it does not silently resume across prompt
 
 ## Analysis and evidence so far
 
-05 reads explicitly selected saved runs. Set `PAIRED_RUN` after running 04; until
+05 reads explicitly selected saved runs. It discovers the latest complete paired run (or pin `PAIRED_RUN`); until
 then, it prints PENDING and claims no retrieval benefit. It exports CSV tables and
 input hashes under `output/05_analysis/`. Comparisons recompute checks with the same
 evaluator. The test split remains reserved; this development sample has already
@@ -92,10 +92,26 @@ notes are assistant observations, not validated human accuracy labels.
 python -m unittest discover -s tests -v
 ```
 
-Complete the paired run, set its path in 05, and run the analysis notebook.
+Complete the paired run and run 05; it identifies the latest complete paired run.
 Then present successes, failures, and limitations; do not infer factual superiority
 from formatting scores. A frozen test protocol and independent content evaluation
 would be needed for stronger scientific claims. The baseline prototype can be
 presented without claiming reliable automatic revision advice.
 
 ARIES: D'Arcy et al., ACL 2024, https://arxiv.org/abs/2306.12587.
+
+## Small integration from Tui's approach
+
+After checkpoint `405363d`, quotation verification and paired analysis were added
+without replacing the notebooks or changing the task. `quote_verification.py`
+checks explicit quotations (at least four words) against supplied context using
+exact normalized matching. It rejects changed numbers; it does not verify claim
+support, and unmatched proposed wording is not automatically called hallucination.
+No quotations means not assessed. The selector still uses structural checks only.
+
+05 includes descriptive bootstrap intervals for the equal-paper mean difference
+in check-pass rates. It resamples papers to account for multiple comments from one
+paper. It refuses incomplete paired runs. These intervals are not evidence of
+factual accuracy and do not remove the bias from development-sample reuse.
+Upload `quote_verification.py` alongside the other helper modules in Colab.
+Tui's source folder and original experiments remain unchanged and ignored by Git.
