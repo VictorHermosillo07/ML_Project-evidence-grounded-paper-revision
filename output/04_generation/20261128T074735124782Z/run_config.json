@@ -1,0 +1,113 @@
+{
+  "models": {
+    "qwen": {
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "system_role": true
+    },
+    "phi": {
+      "id": "microsoft/Phi-4-mini-instruct",
+      "system_role": true
+    }
+  },
+  "evidence_path": "output/03_retrieval/train_dev/20261119T205516081624Z/retrieved_evidence.jsonl",
+  "evidence_sha256": "c379fd3c42a38b2531246d00a746e127152797cc108dacb05f105bde6d48323c",
+  "method": "sbert",
+  "split": "dev",
+  "seed": 42,
+  "max_comments": 20,
+  "selected_comments": [
+    [
+      "EhYjZy6e1gJ",
+      1
+    ],
+    [
+      "5NA1PinlGFu",
+      0
+    ],
+    [
+      "Ti2i204vZON",
+      0
+    ],
+    [
+      "SkeFl1HKwr",
+      2
+    ],
+    [
+      "S1g_S0VYvr",
+      0
+    ],
+    [
+      "HklvmlrKPB",
+      0
+    ],
+    [
+      "C0qJUx5dxFb",
+      0
+    ],
+    [
+      "BJleph4KvS",
+      2
+    ],
+    [
+      "o_HsiMPYh_x",
+      0
+    ],
+    [
+      "6Q52pZ-Th7N",
+      2
+    ],
+    [
+      "6Q52pZ-Th7N",
+      0
+    ],
+    [
+      "BylldnNFwS",
+      1
+    ],
+    [
+      "RQ428ZptQfU",
+      0
+    ],
+    [
+      "S6eHczgYpnu",
+      0
+    ],
+    [
+      "xppLmXCbOw1",
+      2
+    ],
+    [
+      "5Qkd7-bZfI",
+      0
+    ],
+    [
+      "NuzF7PHTKRw",
+      0
+    ],
+    [
+      "nf3A0WZsXS5",
+      2
+    ],
+    [
+      "RmB-zwXOIVC",
+      1
+    ],
+    [
+      "rJxok1BYPr",
+      1
+    ]
+  ],
+  "top_k": 5,
+  "input_budgets": {
+    "qwen": 4096,
+    "phi": 4096
+  },
+  "max_paragraph_tokens": 450,
+  "prefix_tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+  "prompt_version": "v5_missing_evidence",
+  "max_new_tokens": 300,
+  "do_sample": false,
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "5.21.0"
+}

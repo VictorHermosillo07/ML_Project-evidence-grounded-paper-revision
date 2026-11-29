@@ -1,0 +1,7 @@
+model,doc_id,comment_id,input_tokens,output_tokens,seconds,format_issues,has_citation,unknown_ids,output_limit
+qwen,EhYjZy6e1gJ,1,1301,201,8.562407040997641,[],True,[],False
+qwen,5NA1PinlGFu,0,1139,196,7.425902791990666,[],True,[],False
+qwen,Ti2i204vZON,0,1808,237,10.769205791002605,[],True,[],False
+phi,EhYjZy6e1gJ,1,1259,217,14.39757945900783,[],True,[],False
+phi,5NA1PinlGFu,0,1073,233,10.883791041997029,"['heading_format', 'missing_section_content', 'no_evidence_citation']",False,[],False
+phi,Ti2i204vZON,0,1759,240,12.702054749999661,[],True,[],False

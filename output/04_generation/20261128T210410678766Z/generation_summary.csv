@@ -1,0 +1,61 @@
+model,doc_id,comment_id,input_tokens,output_tokens,seconds,format_issues,has_citation,unknown_ids,output_limit
+qwen,EhYjZy6e1gJ,1,1453,165,7.300145665998571,[],True,[],False
+qwen,5NA1PinlGFu,0,1291,175,6.999723541986896,[],True,[],False
+qwen,Ti2i204vZON,0,1960,172,8.24533141698339,[],False,[],False
+qwen,SkeFl1HKwr,2,490,85,3.0631033749959897,['heading_format'],False,[],False
+qwen,S1g_S0VYvr,0,1848,180,8.38053300001775,[],True,[],False
+qwen,HklvmlrKPB,0,1284,142,5.9719411250262056,[],True,[],False
+qwen,C0qJUx5dxFb,0,1278,200,7.8795300829806365,[],True,[],False
+qwen,BJleph4KvS,2,1466,206,8.539400125009706,[],True,[],False
+qwen,o_HsiMPYh_x,0,957,154,6.206273208023049,[],True,[],False
+qwen,6Q52pZ-Th7N,2,1506,210,9.19069791698712,[],True,[],False
+qwen,6Q52pZ-Th7N,0,2167,186,10.270942792005371,[],False,[],False
+qwen,BylldnNFwS,1,1536,221,9.398381291975966,[],True,[],False
+qwen,RQ428ZptQfU,0,927,151,5.882202832988696,[],True,[],False
+qwen,S6eHczgYpnu,0,1646,148,6.953940417006379,[],True,[],False
+qwen,xppLmXCbOw1,2,1078,131,5.310907499981113,"['heading_format', 'missing_section_content']",True,[],False
+qwen,5Qkd7-bZfI,0,2092,174,8.767557999992277,[],True,[],False
+qwen,NuzF7PHTKRw,0,1475,214,8.938090624986216,[],True,[],False
+qwen,nf3A0WZsXS5,2,1380,222,8.969505540997488,[],True,[],False
+qwen,RmB-zwXOIVC,1,1904,300,13.027975542005152,[],True,[],True
+qwen,rJxok1BYPr,1,1795,277,12.012384667003062,[],True,[],False
+phi,EhYjZy6e1gJ,1,1411,294,14.218003791989759,['citation_style'],True,[],False
+phi,5NA1PinlGFu,0,1225,199,8.352063458005432,[],True,[],False
+phi,Ti2i204vZON,0,1911,233,11.183579666976584,['citation_style'],True,[],False
+phi,SkeFl1HKwr,2,477,72,3.4118873749976046,[],False,[],False
+phi,S1g_S0VYvr,0,1769,206,12.468171958025778,['citation_style'],True,[],False
+phi,HklvmlrKPB,0,1206,182,8.044334415986668,[],False,[],False
+phi,C0qJUx5dxFb,0,1199,143,6.388978791976115,[],True,[],False
+phi,BJleph4KvS,2,1399,279,12.019604291010182,[],False,[],False
+phi,o_HsiMPYh_x,0,924,253,9.863846166001167,[],True,[],False
+phi,6Q52pZ-Th7N,2,1445,218,11.051217166997958,[],True,[],False
+phi,6Q52pZ-Th7N,0,2017,198,12.357038584013935,['citation_style'],True,[],False
+phi,BylldnNFwS,1,1480,173,9.346640083997045,[],True,[],False
+phi,RQ428ZptQfU,0,886,222,10.20394233299885,[],True,[],False
+phi,S6eHczgYpnu,0,1611,235,12.43293579199235,[],True,[],False
+phi,xppLmXCbOw1,2,1049,166,8.082006790995365,[],False,[],False
+phi,5Qkd7-bZfI,0,2050,205,12.199867957999231,[],True,[],False
+phi,NuzF7PHTKRw,0,1419,151,8.240912375011249,[],True,[],False
+phi,nf3A0WZsXS5,2,1344,225,11.23199970801943,[],True,[],False
+phi,RmB-zwXOIVC,1,1834,211,11.931219207996037,['citation_style'],True,[],False
+phi,rJxok1BYPr,1,1699,300,15.562829457980115,[],True,[],True
+qwen_7b,EhYjZy6e1gJ,1,1453,138,17.69866512500448,['citation_style'],True,[55],False
+qwen_7b,5NA1PinlGFu,0,1291,300,22.97546141699422,"['heading_format', 'missing_section_content']",True,[],True
+qwen_7b,Ti2i204vZON,0,1960,94,13.271154207992367,['citation_style'],True,[],False
+qwen_7b,SkeFl1HKwr,2,490,31,3.1990927500010002,[],False,[],False
+qwen_7b,S1g_S0VYvr,0,1848,130,13.393643666990101,['citation_style'],True,[],False
+qwen_7b,HklvmlrKPB,0,1284,75,8.169947084010346,['citation_style'],True,[],False
+qwen_7b,C0qJUx5dxFb,0,1278,141,11.702949250000529,"['heading_format', 'missing_section_content', 'citation_style']",True,[],False
+qwen_7b,BJleph4KvS,2,1466,183,14.749966791976476,[],True,[],False
+qwen_7b,o_HsiMPYh_x,0,957,154,11.248459875001572,[],True,[],False
+qwen_7b,6Q52pZ-Th7N,2,1506,88,9.696270457992796,"['heading_format', 'missing_section_content']",True,[],False
+qwen_7b,6Q52pZ-Th7N,0,2167,300,24.919642166991252,"['heading_format', 'missing_section_content', 'citation_style']",True,[],True
+qwen_7b,BylldnNFwS,1,1536,93,10.109810333000496,[],True,[],False
+qwen_7b,RQ428ZptQfU,0,927,65,6.384951957996236,['citation_style'],True,[],False
+qwen_7b,S6eHczgYpnu,0,1646,124,12.160128290997818,[],True,[],False
+qwen_7b,xppLmXCbOw1,2,1078,55,6.39712700000382,['citation_style'],True,[],False
+qwen_7b,5Qkd7-bZfI,0,2092,148,15.723823125008494,[],True,[],False
+qwen_7b,NuzF7PHTKRw,0,1475,153,13.36589416701463,['citation_style'],True,[],False
+qwen_7b,nf3A0WZsXS5,2,1380,112,10.663616457983153,['citation_style'],True,[],False
+qwen_7b,RmB-zwXOIVC,1,1904,123,13.417833541985601,['citation_style'],True,[],False
+qwen_7b,rJxok1BYPr,1,1795,175,15.932374750002054,['citation_style'],True,[],False

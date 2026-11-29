@@ -37,3 +37,6 @@ output/02_preparation/*.part
 
 # Locally generated fine-tuned model weights
 output/03b_fine_tuning/*/model/
+
+# Downloaded reference project; never publish the archive or duplicate data.
+/tui/

@@ -1,0 +1,4 @@
+model,doc_id,comment_id,input_tokens,output_tokens,seconds,format_issues,has_citation,unknown_ids,output_limit
+qwen,EhYjZy6e1gJ,1,1453,165,7.300145665998571,[],True,[],False
+phi,EhYjZy6e1gJ,1,1411,294,14.218003791989759,['citation_style'],True,[],False
+qwen_7b,EhYjZy6e1gJ,1,1453,138,19.985567875002744,['citation_style'],True,[55],False

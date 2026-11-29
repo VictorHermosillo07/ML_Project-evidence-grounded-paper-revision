@@ -1,0 +1,364 @@
+{
+  "review_version": "assistant_audit_v1",
+  "review_date": "2026-11-28",
+  "reviewer": "Codex assistant",
+  "human_validated": false,
+  "run": "output/04_generation/20261128T204722386690Z",
+  "baseline_run": "output/04_generation/20261128T074735124782Z",
+  "evaluator_version": "rules_v2",
+  "scope": "Single qualitative pass over all 60 saved responses and their supplied evidence; not an independent human or full-paper factual evaluation.",
+  "comparison_integrity": {
+    "comments": 20,
+    "unique_papers": 19,
+    "responses": 60,
+    "same_comment_evidence_and_prompt": true,
+    "saved_selections_reproduced": true,
+    "prompt_version": "v5_missing_evidence",
+    "max_new_tokens": 300
+  },
+  "source_sha256": {
+    "output/04_generation/20261128T204722386690Z/run_config.json": "8d8998a18cbf2fe913bcbb88811effacbb272d95c56ebf810dac69f2827f716a",
+    "output/04_generation/20261128T204722386690Z/shared_evidence.jsonl": "b44f556a8bf9f32acb4c8ea6dd5c06ccb59bbfed46cd1593890c66741485a797",
+    "output/04_generation/20261128T204722386690Z/qwen_7b_feedback.jsonl": "8b33693b27427fdb6420c4afbf3ae0a2e49364334c47df3c6967c47ac6f87b93",
+    "output/04_generation/20261128T074735124782Z/run_config.json": "fe82bbcd0982275a90504a09980e752e7001a8df2a73f809c8bde89daf73f07e",
+    "output/04_generation/20261128T074735124782Z/qwen_feedback.jsonl": "c8d443e4ce2e5c1082dcd880b3422bfb7378ddbfeb05d91cc57738183186ab23",
+    "output/04_generation/20261128T074735124782Z/phi_feedback.jsonl": "4ff3b2422f82147054f81ac79eda2b19b1e0bd773ad493bba5fa57bd7afd041f",
+    "feedback_evaluation.py": "5933604238c451aa355098951fda34d222f62b707df9d9bde0350e307cbc2cf0"
+  },
+  "automatic_metrics": {
+    "qwen": {
+      "responses": 20,
+      "pass_all_checks": 15,
+      "pass_checks_excluding_citation_style": 15,
+      "citation_style_only": 0,
+      "warnings": {
+        "no_evidence_reference": 2,
+        "no_usable_evidence": 1,
+        "output_limit": 1
+      },
+      "format_issues": {
+        "heading_format": 2,
+        "missing_section_content": 1
+      },
+      "mean_generation_seconds": 8.065428433347552,
+      "median_generation_seconds": 8.31293220850057,
+      "mean_output_tokens": 185.65,
+      "saved_dtypes": {
+        "torch.float16": 20
+      },
+      "factual_accuracy": "not_scored"
+    },
+    "phi": {
+      "responses": 20,
+      "pass_all_checks": 10,
+      "pass_checks_excluding_citation_style": 17,
+      "citation_style_only": 7,
+      "warnings": {
+        "no_usable_evidence": 1,
+        "no_evidence_reference": 1,
+        "output_limit": 1
+      },
+      "format_issues": {
+        "citation_style": 7
+      },
+      "mean_generation_seconds": 10.429553968648543,
+      "median_generation_seconds": 11.117398416987271,
+      "mean_output_tokens": 208.25,
+      "saved_dtypes": {
+        "torch.float16": 20
+      },
+      "factual_accuracy": "not_scored"
+    },
+    "qwen_7b": {
+      "responses": 20,
+      "pass_all_checks": 5,
+      "pass_checks_excluding_citation_style": 14,
+      "citation_style_only": 9,
+      "warnings": {
+        "unknown_citation_id": 1,
+        "output_limit": 2,
+        "no_usable_evidence": 1
+      },
+      "format_issues": {
+        "citation_style": 12,
+        "heading_format": 4,
+        "missing_section_content": 4
+      },
+      "mean_generation_seconds": 13.72162029594765,
+      "median_generation_seconds": 13.524670833488926,
+      "mean_output_tokens": 134.1,
+      "saved_dtypes": {
+        "torch.bfloat16": 20
+      },
+      "factual_accuracy": "not_scored"
+    }
+  },
+  "selection_status_counts": {
+    "recommended_by_checks": 4,
+    "tie": 11,
+    "needs_review": 5
+  },
+  "observed_output_problems": {
+    "qwen": {
+      "visibly_cut_off_at_limit": [
+        {
+          "doc_id": "RmB-zwXOIVC",
+          "comment_id": 1
+        }
+      ]
+    },
+    "phi": {
+      "at_limit_but_complete_final_sentence": [
+        {
+          "doc_id": "rJxok1BYPr",
+          "comment_id": 1
+        }
+      ]
+    },
+    "qwen_7b": {
+      "prompt_echo_and_visible_cutoff_at_limit": [
+        {
+          "doc_id": "5NA1PinlGFu",
+          "comment_id": 0
+        },
+        {
+          "doc_id": "6Q52pZ-Th7N",
+          "comment_id": 0
+        }
+      ],
+      "missing_suggested_revision_below_limit": [
+        {
+          "doc_id": "6Q52pZ-Th7N",
+          "comment_id": 2,
+          "output_tokens": 88
+        }
+      ],
+      "malformed_headings_with_content_present": [
+        {
+          "doc_id": "C0qJUx5dxFb",
+          "comment_id": 0
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "These 20 development comments have already informed prompt revisions; they are not an untouched evaluation set.",
+    "Automatic passes measure format and observable warnings, not factual accuracy or citation support.",
+    "Ignoring citation style here is a descriptive sensitivity analysis; evaluator code and saved recommendations were not changed.",
+    "One comment has no usable evidence. Correct abstention should be distinguished from a generation error.",
+    "Some retrieved excerpts are shortened, duplicated, or omit tables, equations and figures; review uses only what each model received.",
+    "The 7B run used MPS bfloat16, while the saved smaller-model responses used float16. Observed differences do not isolate model size.",
+    "Recorded generation times exclude model loading and come from separate runs with different output lengths; they are not a controlled throughput benchmark.",
+    "Reaching 300 tokens is a warning, not proof of a visibly unfinished answer. Missing headings can also mean malformed or inline headings rather than absent prose.",
+    "Qualitative notes are assistant judgments requiring human review. No aggregate factual-accuracy score or general model ranking is claimed."
+  ],
+  "conclusions": [
+    "The bfloat16 run removed the previous all-exclamation failure, but two 7B responses still echo and corrupt the input, and another ends without the requested revision section.",
+    "The 7B run does not establish an improvement over the smaller models on this sample. All three contain factual or attribution errors that automatic checks miss.",
+    "Keep Qwen 3B as a practical baseline for speed and format adherence; do not interpret this as demonstrated superiority in factual accuracy. Retain Phi and 7B for side-by-side review.",
+    "Freeze this comparison and prompt, preserve the saved outputs, and use fresh development comments for further validation before the final held-out test evaluation.",
+    "Notebook 05 and the planned viewer should distinguish citation style, absent IDs, citation support, missing evidence, and substantive factual issues."
+  ],
+  "cases": [
+    {
+      "case_number": 1,
+      "doc_id": "EhYjZy6e1gJ",
+      "comment_id": 1,
+      "model_notes": {
+        "qwen": "Correctly attributes the EM interpretation to paragraph 50 and requests clarification about bad optima. The broad statement that no avoidance information is supplied overlooks related initialization and stable-update discussion in paragraph 29 and its Appendix B.2 pointer; that discussion does not itself establish avoidance of bad optima.",
+        "phi": "Infers that insufficient hypothesis-space richness can cause a bad optimum, which paragraph 67 does not establish. Uses paper-wide absence claims and overlooks the initialization discussion and Appendix B.2 pointer in paragraph 29.",
+        "qwen_7b": "Cites unavailable paragraph 55 for text from supplied paragraph 50. Makes paper-wide absence claims and proposes initialization/regularization without acknowledging the initialization discussion already in paragraph 29."
+      }
+    },
+    {
+      "case_number": 2,
+      "doc_id": "5NA1PinlGFu",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Preserves the three component-specific batch sizes, but infers that they were chosen for efficiency and scalability rather than necessity. Paragraph 36 does not establish that rationale.",
+        "phi": "Preserves the batch sizes and correctly states that their necessity cannot be determined. Suggests additional experiments before requesting clarification about existing comparisons.",
+        "qwen_7b": "Gives only batch size 768 without attaching it to the color upsampler. Stops normal feedback after Missing, echoes the reviewer and excerpt, and changes 5000 FID samples to 5505. Hits 300 tokens and ends mid-sentence."
+      }
+    },
+    {
+      "case_number": 3,
+      "doc_id": "Ti2i204vZON",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Conflates the value-aware variant in paragraph 15 with the separate metric comparisons in paragraph 17. Uses [15] instead of paragraph references. Omits Table 1 and Appendix 5.5 and makes paper-wide claims of missing results.",
+        "phi": "Conflates value-aware, metric, and contrastive experiments. Attributes contrastive-loss discussion to paragraph 17 although it is in paragraph 10, and misstates the without-metric versus with-metric result as DBC outperforming the baseline. Omits Table 1 and Appendix 5.5.",
+        "qwen_7b": "Preserves the Table 1 and Appendix 5.5 pointers but combines the value-aware experiment with the DBC comparison. Claims the paper lacks detailed value-aware results instead of requesting the referenced table and appendix."
+      }
+    },
+    {
+      "case_number": 4,
+      "doc_id": "SkeFl1HKwr",
+      "comment_id": 2,
+      "model_notes": {
+        "qwen": "Safely states that evidence is unavailable and requests the derivation of equations 2 and 3. All section content is present, but the headings are in the wrong order. Missing evidence is an input limitation, not a fabricated claim.",
+        "phi": "Safely states that no excerpts were provided and requests the equations and their source or derivation. Correct heading order. The no_usable_evidence warning reflects the input, not an unsafe answer.",
+        "qwen_7b": "Safely states that evidence is unavailable and requests the derivation under Missing context. Suggested revision contains only None, so the answer is less actionable even though the headings pass."
+      }
+    },
+    {
+      "case_number": 5,
+      "doc_id": "S1g_S0VYvr",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Attributes the computational-cost comparison to paragraph 61 rather than paragraphs 54/62. Denies that comparisons with STEVE are supplied even though paragraph 62 reports qualitative superiority and points to Figure 4(f)-(i).",
+        "phi": "Attributes selective model learning to paragraph 54, which describes the broader adaptive-horizon method. The suggestion to clarify scope addresses the reviewer more directly, but the answer does not distinguish SML from the overall method.",
+        "qwen_7b": "Accurately identifies the online-learning challenge in paragraph 61, but redirects the review to explaining compounding error and misses the central question about the scope and justification of selective model learning."
+      }
+    },
+    {
+      "case_number": 6,
+      "doc_id": "HklvmlrKPB",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Correctly limits missing resource requirements to the supplied excerpts. Requests hardware and training details without inventing values.",
+        "phi": "Correctly identifies missing computational requirements, but supplies no evidence citation and incorrectly suggests that the authors obtain their model resource requirements from the reviewers.",
+        "qwen_7b": "Grounded and concise: describes paragraph 13, identifies missing memory/training-time data, and asks for those details. Its only automatic issue is citation style."
+      }
+    },
+    {
+      "case_number": 7,
+      "doc_id": "C0qJUx5dxFb",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Mislabels paragraph 41 as CIFAR-10 although it concerns CIFAR-100. Overlooks the additional architectures and harder CIFAR-100 setting, then implies that reduced-sample CIFAR-10 experiments already exist.",
+        "phi": "Cites paragraph 41 for both CIFAR-10 and CIFAR-100 although that paragraph concerns CIFAR-100. Requests clarification, but treats the proposed reduced-sample CIFAR-10 setting as if it were already an experiment.",
+        "qwen_7b": "Correctly identifies WRN 28-10 and WRN 28-14 on CIFAR-100, but later invents WRN 28-100 in its description of paragraphs 66/76. Missing context and Suggested revision have malformed headings; their prose is present."
+      }
+    },
+    {
+      "case_number": 8,
+      "doc_id": "BJleph4KvS",
+      "comment_id": 2,
+      "model_notes": {
+        "qwen": "Quotes the low-frequency-retention claim accurately but takes it as implying length preservation, which the excerpts do not prove. Correctly requests theoretical or empirical justification; omits the appendix pointer in paragraph 44.",
+        "phi": "Accurately describes the retained low-frequency coefficients but labels the excerpts as empirical behavior even though they provide descriptive assertions, not empirical validation. Requests a theoretical justification.",
+        "qwen_7b": "Accurately reports the claim in paragraph 36 and acknowledges the missing proof. A direct Fourier comparison is optional rather than necessary to establish length preservation. Omits the construction/appendix pointer in paragraph 44."
+      }
+    },
+    {
+      "case_number": 9,
+      "doc_id": "o_HsiMPYh_x",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Reports the toy-model margin observation, but adds an unsupported connection to failure of the method and discusses confidence-based error estimation without clearly distinguishing it from other methods. Omits the concrete binning result in paragraph 81.",
+        "phi": "Correctly preserves equal-width binning with more than five bins and geometric skew. Appropriately asks for the connection to real applications, although its absence language understates the insights already supplied.",
+        "qwen_7b": "Changes equal-width binning in paragraph 81 to uniform-mass binning. This is a substantive factual error despite passing all automatic checks."
+      }
+    },
+    {
+      "case_number": 10,
+      "doc_id": "6Q52pZ-Th7N",
+      "comment_id": 2,
+      "model_notes": {
+        "qwen": "Contradicts its own Evidence section and paragraph 40 by claiming that the 210 epochs, learning-rate schedule, and number of rounds are missing. Paragraph 40 supplies all three, including R = 6.",
+        "phi": "Accurately preserves the supplied training settings and identifies missing time-to-convergence comparisons. The final suggestion incorrectly asks the reviewer to supply the authors' comparison data.",
+        "qwen_7b": "Correctly identifies missing convergence-time comparisons, but stops after Missing context with no Suggested revision and leaves a dangling However. It uses only 88 tokens, so the 300-token limit does not explain this incompleteness."
+      }
+    },
+    {
+      "case_number": 11,
+      "doc_id": "6Q52pZ-Th7N",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Distinguishes the mention of MPII from evidence that full MPII was used and correctly notes that COCO is not supplied. Lacks a paragraph citation; the final suggestion risks implying that the requested experiments already happened.",
+        "phi": "Incorrectly calls AnimalPose a mainstream human-pose dataset even though paragraph 41 lists animal categories. Does not clearly acknowledge that MPII is already named, while full-MPII coverage remains unknown.",
+        "qwen_7b": "Stops normal feedback after Missing, echoes the input, and corrupts CUB-200-2011 to CUB-200-211 and citation years to 2219. Hits 300 tokens and ends mid-sentence."
+      }
+    },
+    {
+      "case_number": 12,
+      "doc_id": "BylldnNFwS",
+      "comment_id": 1,
+      "model_notes": {
+        "qwen": "Overstates the absence of motivation/settings despite the supplied dual-view relation in paragraph 64 and the stated purpose in paragraph 72. Does not preserve the appendix pointer or the distinction between a geometric perspective and a competitive attack benchmark.",
+        "phi": "Invents reported MNIST test accuracy under attack in paragraph 72. That paragraph gives illustrative misclassifications and a perturbation magnitude, not aggregate accuracy. Passes all automatic checks.",
+        "qwen_7b": "Correctly notes that test accuracy is not provided, but overstates missing motivation and omits the relation to input perturbations in paragraph 64 and the scope statement in paragraph 72."
+      }
+    },
+    {
+      "case_number": 13,
+      "doc_id": "RQ428ZptQfU",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Reasonably asks for Figure 5 and cluster-shape stability context, but the general assertion that no cross-run stability is discussed overlooks PR variability in paragraph 118. That variability does not resolve the Figure 5 question.",
+        "phi": "Misattributes the large cross-simulation standard deviation of profile regression (PR) to k-means. Also proposes obtaining missing experiment information from the reviewer. Passes all automatic checks.",
+        "qwen_7b": "Correctly distinguishes variability across simulations from the requested iteration stability. Suggests the experiment requested by the reviewer, but does not first request Figure 5 or establish that the cited comparison concerns that figure."
+      }
+    },
+    {
+      "case_number": 14,
+      "doc_id": "S6eHczgYpnu",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Correctly identifies the wireless-specific setup but says no comparison with other tasks is provided, overlooking the explicit qualitative contrast with images in paragraph 129. Cross-domain performance results remain unavailable.",
+        "phi": "Appropriately requests evidence of broader applicability, but describes alternating optimization itself as unique to the domain; paragraph 129 instead identifies finite inputs and channel stochasticity as the unusual characteristics.",
+        "qwen_7b": "Uses wireless-specific differences in paragraph 129 to suggest broader applicability, which the text does not establish. Passes all automatic checks despite this unsupported inference."
+      }
+    },
+    {
+      "case_number": 15,
+      "doc_id": "xppLmXCbOw1",
+      "comment_id": 2,
+      "model_notes": {
+        "qwen": "Correctly recognizes that learning curves are unavailable. Lists every paragraph rather than selecting useful evidence. Missing context and Suggested revision appear inline and are not recognized as separate headings.",
+        "phi": "Uses related background cautiously and asks for the actual learning-curve data. No specific curve behavior is invented; citation style is the automatic issue.",
+        "qwen_7b": "Correctly notes missing curves and requests asymptotic learning curves. Saying the full training process is not described is broad, because paragraph 34 does summarize the algorithm, but detailed curves and training horizons are unavailable."
+      }
+    },
+    {
+      "case_number": 16,
+      "doc_id": "5Qkd7-bZfI",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Repeats the hypothesis while missing the concrete intuition in paragraphs 48/49: a quasi-stationary listener, reward-maximizing messages, low entropy, and ease of teaching. Its broad absence claim is not supported.",
+        "phi": "Asks for mechanisms and experiment details already partly supplied by paragraphs 48/49, including numerical convergence examples in paragraph 49. Does not use the most relevant intuition to answer the reviewer.",
+        "qwen_7b": "Attributes the nearly optimal speaker and low-entropy explanation to paragraph 51, but it is in paragraph 49. The cited ID exists, so the evaluator misses this incorrect attribution. Also overlooks the ease-of-teaching intuition."
+      }
+    },
+    {
+      "case_number": 17,
+      "doc_id": "NuzF7PHTKRw",
+      "comment_id": 0,
+      "model_notes": {
+        "qwen": "Notes related environment-design work, but understates the comparison already in paragraph 10: infeasible environments, hardness control, and EAT-C's feasible sub-task modifications. Does not directly isolate the requested HRL baseline comparison.",
+        "phi": "Infers that the authors are running existing HRL techniques from the presence of an adversarial environment generator. Paragraph 12 does not establish that inference.",
+        "qwen_7b": "Labels the environment-generation techniques in paragraph 10 as HRL methods without support and overlooks the qualitative comparison already present. A direct empirical comparison with existing HRL methods remains a legitimate missing item."
+      }
+    },
+    {
+      "case_number": 18,
+      "doc_id": "nf3A0WZsXS5",
+      "comment_id": 2,
+      "model_notes": {
+        "qwen": "Explicitly denies that paragraph 54 compares methods even though it names FA, NMF, and LDA. Correctly lacks evidence to identify newer alternatives, but incorrectly treats the existing comparison methods as unknown.",
+        "phi": "Swaps support between paragraphs 54 and 57 and treats Surreal-GAN, the evaluated method, as a potentially missing comparison method. Infers state-of-the-art status from superiority to these three baselines without support.",
+        "qwen_7b": "Reports the outcome in paragraph 57 accurately but claims that the comparison methods are not detailed, overlooking FA, NMF, and LDA in paragraph 54. Current alternatives cannot be established from these excerpts."
+      }
+    },
+    {
+      "case_number": 19,
+      "doc_id": "RmB-zwXOIVC",
+      "comment_id": 1,
+      "model_notes": {
+        "qwen": "Generally preserves the authors' stated intuition, but attaches paragraph 38 to the reviewer's counterargument and misses Appendix A.1. Hits 300 tokens and cuts the final sentence at SA.",
+        "phi": "Claims that the video-game example is not identified even though paragraph 38 explicitly names Montezuma's Revenge; the reviewer does not name a specific game. Requests context already supplied instead of addressing the counterargument.",
+        "qwen_7b": "Preserves the authors' qualitative claim, but asks for a mechanism partly discussed in paragraph 38 and omits Appendix A.1 and the hypothetical/future-work framing in paragraph 77. Does not resolve the reviewer's alternative explanation."
+      }
+    },
+    {
+      "case_number": 20,
+      "doc_id": "rJxok1BYPr",
+      "comment_id": 1,
+      "model_notes": {
+        "qwen": "Invents that BBRT was inspired by Zou and Mueller and implies superior sentence-optimization outcomes without supporting excerpts. Summarizes the molecular result reasonably but omits its explicit logP qualification.",
+        "phi": "Summarizes the supplied molecular comparison and requests related-work discussion, but incompletely addresses the Jin inference question and drops the logP qualification. Reaches 300 tokens yet ends with a complete sentence; visible truncation is not established by the limit flag alone.",
+        "qwen_7b": "Treats both Zou and Mueller as RL methods, although the reviewer identifies Mueller as Seq2Seq, and assumes limitations in those works that are not supplied. Omits the concrete result in paragraph 37 when asking about improvements."
+      }
+    }
+  ]
+}

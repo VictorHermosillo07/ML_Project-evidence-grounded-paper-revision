@@ -1,0 +1,7 @@
+model,doc_id,comment_id,input_tokens,output_tokens,seconds,format_issues,warnings,evaluator_version,has_citation,unknown_ids,output_limit
+qwen,5NA1PinlGFu,0,1291,175,6.999723541986896,[],[],rules_v3,True,[],False
+qwen,6Q52pZ-Th7N,0,2167,186,10.270942792005371,[],['no_evidence_reference'],rules_v3,False,[],False
+phi,5NA1PinlGFu,0,1225,199,8.352063458005432,[],[],rules_v3,True,[],False
+phi,6Q52pZ-Th7N,0,2017,198,12.357038584013935,['citation_style'],[],rules_v3,True,[],False
+qwen_7b,5NA1PinlGFu,0,1291,217,21.06682166698738,[],[],rules_v3,True,[],False
+qwen_7b,6Q52pZ-Th7N,0,2167,158,16.54662891701446,['citation_style'],[],rules_v3,True,[],False
